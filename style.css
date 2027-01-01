@@ -1,0 +1,33 @@
+body {
+    font-family: Courier, monospace;
+    margin: 40px;
+    line-height: 1.6;
+}
+
+header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 16px 64px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.contact-links {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.intro {
+    flex: 1 1 300px;
+}
+
+h2 {
+       font-size: 20px;
+       margin: 0 0 2px;
+}
